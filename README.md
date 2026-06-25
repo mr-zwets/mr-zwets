@@ -14,6 +14,12 @@ Spearheaded the development of the CashTokens ecosystem and advanced smart contr
 
 &nbsp;&nbsp; 🎪 [CashScript Playground](https://playground.cashscript.org/) - Online Playground for experimentation with CashScript
 
+&nbsp;&nbsp; ✅ [Verifier.cash](https://www.verifier.cash/) - Competition website for building optimized ZK verifiers on Bitcoin Cash
+
+&nbsp;&nbsp; 🥇 [zk-verifier-bench](https://github.com/mr-zwets/zk-verifier-bench) - A benchmark harness for zero-knowledge-proof verifiers on Bitcoin Cash
+
+### Smaller Projects
+
 &nbsp;&nbsp; 🗺️ [TokenExplorer.cash](https://tokenexplorer.cash/) - BCMR token explorer for CashTokens on Bitcoin Cash
 
 &nbsp;&nbsp; 🧉 [Cauldron Swap SDK](https://github.com/mr-zwets/Cauldron-Swap-SDK) - unofficial Cauldron Swap SDK powered by CashScript
