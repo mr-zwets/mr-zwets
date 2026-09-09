@@ -18,9 +18,15 @@ Spearheaded the development of the CashTokens ecosystem and advanced smart contr
 
 &nbsp;&nbsp; 🥇 [zk-verifier-bench](https://github.com/mr-zwets/zk-verifier-bench) - A benchmark harness for zero-knowledge-proof verifiers on Bitcoin Cash
 
-### Smaller Projects
+### Tools for CashTokens metadata
 
-&nbsp;&nbsp; 🗺️ [TokenExplorer.cash](https://tokenexplorer.cash/) - BCMR token explorer for CashTokens on Bitcoin Cash
+*repos are under the Cashonize Github organization*
+
+&nbsp;&nbsp; 🗺️ [TokenExplorer.cash](https://tokenexplorer.cash/) - Explore CashTokens metadata, supply, holders and authchain info for tokens on Bitcoin Cash
+
+&nbsp;&nbsp; 📜 [BCMR Generator](https://bcmr-generator.netlify.app/) - Tool to generate the BCMR metadata file for CashTokens and other identities
+
+### Side Projects
 
 &nbsp;&nbsp; 🧉 [Cauldron Swap SDK](https://github.com/mr-zwets/Cauldron-Swap-SDK) - unofficial Cauldron Swap SDK powered by CashScript
 
@@ -31,11 +37,13 @@ Spearheaded the development of the CashTokens ecosystem and advanced smart contr
   Here's a full list of stuff I made for Bitcoin Cash 💚
 </summary>
 
-### BitcoinCash Web Tools
+### Small BCH Apps
 
-&nbsp;&nbsp; 📜 [BCMR Generator](https://bcmr-generator.netlify.app/) - Web form to generate BCMR metadata file for tokens
+&nbsp;&nbsp; 💎 [BCH Hodl Dapp](https://github.com/mr-zwets/bch-hodl-dapp) - Web application for time locking Bitcoin Cash in a smart contract
 
-&nbsp;&nbsp; 🔎 [Opreturn-Scanner](https://opreturn-scanner.netlify.app/) - Website to scan for sprecific on-chain markers
+&nbsp;&nbsp; 🔄 [Refresh Timer](https://refreshtimer.netlify.app/) - A BCH smart contract prize game
+
+&nbsp;&nbsp; ⛩️ [Bridge portal](https://github.com/mr-zwets/bridgeportal) - Bridge portal front-end for bridging SBCH NFTs to CashTokens
 
 ### TypeScript Libraries
 
@@ -48,6 +56,8 @@ Spearheaded the development of the CashTokens ecosystem and advanced smart contr
 &nbsp;&nbsp; 🪂 [CashTokens Airdrop Tool](https://github.com/mr-zwets/airdrop-tool) - A Typescript program to airdrop fungible tokens to NFT holders
 
 &nbsp;&nbsp; 🔐 [AuthUpdate program](https://github.com/mr-zwets/AuthUpdate) - A Typescript program to update your BCMR metadata on-chain
+
+&nbsp;&nbsp; 🔎 [Opreturn-Scanner](https://opreturn-scanner.netlify.app/) - Website to scan for sprecific on-chain markers
 
 ### Explore the Ecosystem
 
@@ -66,14 +76,6 @@ Spearheaded the development of the CashTokens ecosystem and advanced smart contr
 &nbsp;&nbsp; 🌉 [Reapers-bridge](https://github.com/cashninjas/reapers-bridge) - One-way bridge for NFTs (ERC721) from SmartBCH (EVM) to CashTokens
 
 &nbsp;&nbsp; 💀 [Reapers.cash](https://reapers.cash/) - Website for the Reapers NFT Project
-
-### Small BCH Apps
-
-&nbsp;&nbsp; 💎 [BCH Hodl Dapp](https://github.com/mr-zwets/bch-hodl-dapp) - Web application for time locking Bitcoin Cash in a smart contract
-
-&nbsp;&nbsp; 🔄 [Refresh Timer](https://refreshtimer.netlify.app/) - A BCH smart contract prize game
-
-&nbsp;&nbsp; ⛩️ [Bridge portal](https://github.com/mr-zwets/bridgeportal) - Bridge portal front-end for bridging SBCH NFTs to CashTokens
 
 ### Tutorials
 
@@ -123,6 +125,6 @@ Spearheaded the development of the CashTokens ecosystem and advanced smart contr
 
 ### Other Technologies 
 
-![Technologies](https://skillicons.dev/icons?i=vitest,graphql,supabase,ipfs,postman)
+![Technologies](https://skillicons.dev/icons?i=vitest,graphql,supabase,ipfs,postman,pnpm)
 
 </details>
