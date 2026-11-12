@@ -22,7 +22,7 @@ Spearheaded the development of the CashTokens ecosystem and advanced smart contr
 
 *repos are under the Cashonize Github organization*
 
-&nbsp;&nbsp; 🗺️ [TokenExplorer.cash](https://tokenexplorer.cash/) - Explore CashTokens metadata, supply, holders and authchain info for tokens on Bitcoin Cash
+&nbsp;&nbsp; 🔭 [TokenExplorer.cash](https://tokenexplorer.cash/) - Explore CashTokens metadata, supply, holders and authchain info for tokens on Bitcoin Cash
 
 &nbsp;&nbsp; 📜 [BCMR Generator](https://bcmr-generator.netlify.app/) - Tool to generate the BCMR metadata file for CashTokens and other identities
 
@@ -63,6 +63,8 @@ Spearheaded the development of the CashTokens ecosystem and advanced smart contr
 
 &nbsp;&nbsp; ✅ [BestBchWallets.com](https://www.bestbchwallets.com/) - Website with info about Bitcoin Cash Wallets
 
+&nbsp;&nbsp; 🗺️ [BCH Nodemap](https://github.com/mr-zwets/bch-nodemap) - Live map and census of the Bitcoin Cash P2P network
+
 ### Open-source NFT Project
 
 &nbsp;&nbsp; 🥷 [Ninjas.cash](https://github.com/cashninjas/ninjas.cash) - Cash-Ninja website including WalletConnect and minting logic
@@ -90,6 +92,10 @@ Spearheaded the development of the CashTokens ecosystem and advanced smart contr
 &nbsp;&nbsp; ⚙️ [Demo upgraded-SHA-gate](https://github.com/mr-zwets/sha-gate-website) - Demo for upgraded SHA-gate contract
 
 &nbsp;&nbsp; 🧠 [P2sh assurance contract](https://github.com/mr-zwets/p2shAssuranceContract) - Specification for an improved method for Bitcoin Cash crowdfunding
+
+### Experiments
+
+&nbsp;&nbsp; 📟 CLI node monitors for [BCHN](https://github.com/mr-zwets/bchn-cli-monitor), [BCHD](https://github.com/mr-zwets/bchd-cli-monitor) and [Fulcrum](https://github.com/mr-zwets/fulcrum-cli-monitor) - Terminal dashboards for monitoring Bitcoin Cash nodes and indexers
 
 ### Bitcoin Cash CHIPs
 
