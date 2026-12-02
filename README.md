@@ -18,15 +18,15 @@ Spearheaded the development of the CashTokens ecosystem and advanced smart contr
 
 &nbsp;&nbsp; 🥇 [zk-verifier-bench](https://github.com/mr-zwets/zk-verifier-bench) - A benchmark harness for zero-knowledge-proof verifiers on Bitcoin Cash
 
-### Tools for CashTokens metadata
-
-*repos are under the Cashonize Github organization*
+### Cashonize Organization
 
 &nbsp;&nbsp; 🔭 [TokenExplorer.cash](https://tokenexplorer.cash/) - Explore CashTokens metadata, supply, holders and authchain info for tokens on Bitcoin Cash
 
-&nbsp;&nbsp; 📜 [BCMR Generator](https://bcmr-generator.netlify.app/) - Tool to generate the BCMR metadata file for CashTokens and other identities
+&nbsp;&nbsp; 📦 [bch-wallet-lib](https://github.com/cashonize/bch-wallet-lib) - The TypeScript wallet library powering Cashonize
 
 ### Side Projects
+
+&nbsp;&nbsp; 🗺️ [BCH Nodemap](https://github.com/mr-zwets/bch-nodemap) - Live map and census of the Bitcoin Cash P2P network
 
 &nbsp;&nbsp; 🧉 [Cauldron Swap SDK](https://github.com/mr-zwets/Cauldron-Swap-SDK) - unofficial Cauldron Swap SDK powered by CashScript
 
@@ -53,6 +53,8 @@ Spearheaded the development of the CashTokens ecosystem and advanced smart contr
 
 ### BitcoinCash Developer Tools
 
+&nbsp;&nbsp; 📜 [BCMR Generator](https://bcmr-generator.netlify.app/) - Tool to generate the BCMR metadata file for CashTokens and other identities
+
 &nbsp;&nbsp; 🪂 [CashTokens Airdrop Tool](https://github.com/mr-zwets/airdrop-tool) - A Typescript program to airdrop fungible tokens to NFT holders
 
 &nbsp;&nbsp; 🔐 [AuthUpdate program](https://github.com/mr-zwets/AuthUpdate) - A Typescript program to update your BCMR metadata on-chain
@@ -62,8 +64,6 @@ Spearheaded the development of the CashTokens ecosystem and advanced smart contr
 ### Explore the Ecosystem
 
 &nbsp;&nbsp; ✅ [BestBchWallets.com](https://www.bestbchwallets.com/) - Website with info about Bitcoin Cash Wallets
-
-&nbsp;&nbsp; 🗺️ [BCH Nodemap](https://github.com/mr-zwets/bch-nodemap) - Live map and census of the Bitcoin Cash P2P network
 
 ### Open-source NFT Project
 
@@ -96,6 +96,8 @@ Spearheaded the development of the CashTokens ecosystem and advanced smart contr
 ### Experiments
 
 &nbsp;&nbsp; 📟 CLI node monitors for [BCHN](https://github.com/mr-zwets/bchn-cli-monitor), [BCHD](https://github.com/mr-zwets/bchd-cli-monitor) and [Fulcrum](https://github.com/mr-zwets/fulcrum-cli-monitor) - Terminal dashboards for monitoring Bitcoin Cash nodes and indexers
+
+&nbsp;&nbsp; 📅 [Omarchy BCH Calendar](https://github.com/mr-zwets/omarchy-bch-calendar) - BCH calendar for the Omarchy bar with countdowns to the 1-minute blocks upgrade, the halving and BCH anniversaries
 
 ### Bitcoin Cash CHIPs
 
